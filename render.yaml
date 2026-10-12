@@ -1,6 +1,7 @@
 ﻿services:
   - name: Electrical-Engineer-Unified-Knowledge
-    type: static
+    type: web
+    runtime: static
     buildCommand: pip install mkdocs mkdocs-material pymdown-extensions && mkdocs build --clean
     staticPublishPath: _site
     pullRequestPreviewsEnabled: false
