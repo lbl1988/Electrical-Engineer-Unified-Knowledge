@@ -1,6 +1,8 @@
 # 电气工程全域知识库
 
-> 注册电气工程师 · 理论 + 计算 + 实践 + 案例 四维知识体系
+> 静态演示版：注册电气工程师 · 理论 + 计算 + 实践 + 案例 四维知识体系
+
+本站由 MkDocs 构建为静态文件，可浏览知识条目并使用站内搜索，无需后端服务或登录。内容供学习和演示，实际工程应用前请核对现行标准和项目条件。
 
 **🟢 主站点（GitHub Pages，推荐）**：<https://lbl1988.github.io/Electrical-Engineer-Unified-Knowledge/>
 
@@ -75,7 +77,11 @@ python scripts/export_data.py --format all
 
 ---
 
-## ✅ 部署
+## ✅ 静态部署
+
+Render 使用仓库中的 `render.yaml` 创建 **Static Site**，构建命令生成 `_site/` 并发布该目录。GitHub Pages 可独立使用，不依赖 Render。两者均仅托管构建后的静态文件；数学公式等部分显示功能会加载外部 CDN 资源，需要网络连接。
+
+> 已存在的 Render Web Service 不会因为修改仓库配置自动变成 Static Site；请在 Render 新建 Static Site 并连接此仓库，或使用 GitHub Pages。
 
 每次 push 到 `main` 分支，GitHub Actions 自动：
 

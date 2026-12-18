@@ -1,11 +1,11 @@
-﻿---
+---
 hide:
   - navigation
   - toc
 ---
 
 <div class="kb-hero">
-  <h1>电气工程全域知识库</h1>
+  <h1>电气工程全域知识库 · 静态演示版</h1>
   <p>覆盖国内与国际标准、基础理论与工程实践的全域电气工程知识库。注册电气工程师备考 · 工程设计 · 校审 · 事故分析一站式参考。</p>
   <div class="kb-stats">
     <div><div class="kb-stat-num">60</div><div class="kb-stat-label">基础理论</div></div>
@@ -16,6 +16,9 @@ hide:
     <div><div class="kb-stat-num">523</div><div class="kb-stat-label">术语词条</div></div>
   </div>
 </div>
+
+!!! info "静态演示版"
+    本站展示知识库的现有内容，支持浏览和站内搜索，无需登录或后端服务。内容用于学习和演示；实际工程应用前，请核对现行标准及项目条件。
 
 ## 五层知识模型
 

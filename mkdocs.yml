@@ -1,8 +1,8 @@
-﻿site_name: 电气工程全域知识库
+site_name: 电气工程全域知识库
 docs_dir: docs
 site_dir: _site
 site_url: https://lbl1988.github.io/Electrical-Engineer-Unified-Knowledge/
-repo_url: https://github.com/lbl1988/Registered-Electrical-Engineer-Unified-Knowledge-Base
+repo_url: https://github.com/lbl1988/Electrical-Engineer-Unified-Knowledge
 edit_uri: edit/main/docs/
 
 theme:
@@ -42,10 +42,10 @@ theme:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/lbl1988/Registered-Electrical-Engineer-Unified-Knowledge-Base
+      link: https://github.com/lbl1988/Electrical-Engineer-Unified-Knowledge
       name: 项目仓库
     - icon: fontawesome/solid/book
-      link: https://kb-static-8zpj.onrender.com
+      link: https://lbl1988.github.io/Electrical-Engineer-Unified-Knowledge/
       name: 站点首页
 
 extra_css:
